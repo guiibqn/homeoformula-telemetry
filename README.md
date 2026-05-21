@@ -56,11 +56,14 @@ Abra o navegador em `http://localhost:3001` (Usuário: `admin` | Senha: `adminpa
 ## 🎥 Preview Visual
 
 **Gráfico de Latência Atualizado em Tempo Real:**
+
 Abaixo, a imagem obtida do dashboard do Grafana, exibindo a oscilação de latência simulada pelo Mock rodando em tempo real.
 
 <img width="985" height="429" alt="Image" src="https://github.com/user-attachments/assets/791e9980-e109-4afb-b37e-08c2c2d7dd7a" />
 
 **Demonstração do Sistema (Mock -> Java -> Grafana):**
-Este vídeo demonstra a arquitetura funcionando: o script Node.js (Mock) enviando os pacotes UDP, o terminal do Java recebendo-os, e o Grafana plotando a linha no gráfico automaticamente.
+
+Este vídeo demonstra a arquitetura funcionando: 
+o script Node.js (Mock) enviando os pacotes UDP, o terminal do Java recebendo-os, e o Grafana plotando a linha no gráfico automaticamente.
 
 https://github.com/user-attachments/assets/b126296d-f3fe-4e23-8de2-3ee096acd3ab
